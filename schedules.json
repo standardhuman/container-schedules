@@ -1,7 +1,8 @@
 {
-  "manifestVersion" : 1,
+  "manifestVersion" : 2,
   "schedules" : [
     {
+      "featured" : true,
       "intervals" : [
         {
           "durationSeconds" : 900,
@@ -115,9 +116,15 @@
         "hour" : 9,
         "minute" : 30
       },
-      "version" : 1
+      "tags" : [
+        "focus",
+        "group",
+        "long"
+      ],
+      "version" : 2
     },
     {
+      "featured" : true,
       "intervals" : [
         {
           "durationSeconds" : 900,
@@ -181,9 +188,14 @@
         "hour" : 9,
         "minute" : 30
       },
-      "version" : 1
+      "tags" : [
+        "focus",
+        "long"
+      ],
+      "version" : 2
     },
     {
+      "featured" : true,
       "intervals" : [
         {
           "durationSeconds" : 1500,
@@ -223,9 +235,14 @@
       ],
       "name" : "Solo Sprint",
       "remoteId" : "solo-sprint",
-      "version" : 1
+      "tags" : [
+        "focus",
+        "short"
+      ],
+      "version" : 2
     },
     {
+      "featured" : true,
       "intervals" : [
         {
           "durationSeconds" : 600,
@@ -290,9 +307,14 @@
       ],
       "name" : "Half Day",
       "remoteId" : "half-day",
-      "version" : 1
+      "tags" : [
+        "focus",
+        "medium"
+      ],
+      "version" : 2
     },
     {
+      "featured" : true,
       "intervals" : [
         {
           "customSlogans" : [
@@ -606,6 +628,60 @@
       ],
       "name" : "Morning Practice",
       "remoteId" : "morning-practice",
+      "tags" : [
+        "movement",
+        "meditation",
+        "morning"
+      ],
+      "version" : 2
+    },
+    {
+      "featured" : false,
+      "intervals" : [
+        {
+          "customSlogans" : [
+            "Close tabs.",
+            "File loose papers.",
+            "Wipe the surface."
+          ],
+          "customSymbol" : "tray",
+          "durationSeconds" : 180,
+          "endSoundId" : "",
+          "kind" : "shortBreak",
+          "name" : "Tidy the desk",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Open thoughts that are still circling.",
+            "Park them somewhere you'll find tomorrow."
+          ],
+          "customSymbol" : "square.and.pencil",
+          "durationSeconds" : 300,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Brain dump",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "What went well?",
+            "What was hard?",
+            "What's tomorrow's first move?"
+          ],
+          "customSymbol" : "moon.stars",
+          "durationSeconds" : 300,
+          "kind" : "closingCircle",
+          "name" : "Review the day"
+        }
+      ],
+      "name" : "Evening Wind-Down",
+      "remoteId" : "evening-wind-down",
+      "tags" : [
+        "evening",
+        "reflection",
+        "short"
+      ],
       "version" : 1
     }
   ]
