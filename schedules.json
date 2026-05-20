@@ -1,0 +1,612 @@
+{
+  "manifestVersion" : 1,
+  "schedules" : [
+    {
+      "intervals" : [
+        {
+          "durationSeconds" : 900,
+          "kind" : "openingCircle",
+          "name" : "Opening circle"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 1"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 2"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 3"
+        },
+        {
+          "durationSeconds" : 600,
+          "kind" : "longBreak",
+          "name" : "Longer break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 4"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 5"
+        },
+        {
+          "durationSeconds" : 1800,
+          "kind" : "lunch",
+          "name" : "Lunch"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 6"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 7"
+        },
+        {
+          "durationSeconds" : 600,
+          "kind" : "longBreak",
+          "name" : "Longer break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 8"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 9"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 10"
+        },
+        {
+          "durationSeconds" : 900,
+          "kind" : "closingCircle",
+          "name" : "Closing circle"
+        }
+      ],
+      "name" : "Brotherhood Day",
+      "remoteId" : "brotherhood-day",
+      "startTime" : {
+        "hour" : 9,
+        "minute" : 30
+      },
+      "version" : 1
+    },
+    {
+      "intervals" : [
+        {
+          "durationSeconds" : 900,
+          "kind" : "openingCircle",
+          "name" : "Opening circle"
+        },
+        {
+          "durationSeconds" : 5400,
+          "kind" : "work",
+          "name" : "Deep block 1 (peak)"
+        },
+        {
+          "durationSeconds" : 1200,
+          "kind" : "longBreak",
+          "name" : "Recovery break"
+        },
+        {
+          "durationSeconds" : 3300,
+          "kind" : "work",
+          "name" : "Deep block 2"
+        },
+        {
+          "durationSeconds" : 2100,
+          "kind" : "lunch",
+          "name" : "Lunch"
+        },
+        {
+          "durationSeconds" : 3000,
+          "kind" : "work",
+          "name" : "Deep block 3"
+        },
+        {
+          "durationSeconds" : 900,
+          "kind" : "longBreak",
+          "name" : "Recovery break"
+        },
+        {
+          "durationSeconds" : 2100,
+          "kind" : "work",
+          "name" : "Deep block 4"
+        },
+        {
+          "durationSeconds" : 600,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1200,
+          "kind" : "work",
+          "name" : "Deep block 5 (taper)"
+        },
+        {
+          "durationSeconds" : 900,
+          "kind" : "closingCircle",
+          "name" : "Closing circle"
+        }
+      ],
+      "name" : "Deep Work Day",
+      "remoteId" : "deep-work-day",
+      "startTime" : {
+        "hour" : 9,
+        "minute" : 30
+      },
+      "version" : 1
+    },
+    {
+      "intervals" : [
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 1"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 2"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 3"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 4"
+        }
+      ],
+      "name" : "Solo Sprint",
+      "remoteId" : "solo-sprint",
+      "version" : 1
+    },
+    {
+      "intervals" : [
+        {
+          "durationSeconds" : 600,
+          "kind" : "openingCircle",
+          "name" : "Opening circle"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 1"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 2"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 3"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1800,
+          "kind" : "lunch",
+          "name" : "Lunch"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 4"
+        },
+        {
+          "durationSeconds" : 300,
+          "kind" : "shortBreak",
+          "name" : "Short break"
+        },
+        {
+          "durationSeconds" : 1500,
+          "kind" : "work",
+          "name" : "Timebox 5"
+        },
+        {
+          "durationSeconds" : 600,
+          "kind" : "closingCircle",
+          "name" : "Closing circle"
+        }
+      ],
+      "name" : "Half Day",
+      "remoteId" : "half-day",
+      "version" : 1
+    },
+    {
+      "intervals" : [
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.flexibility",
+          "durationSeconds" : 45,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "90/90 hip transitions × 4/side",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ cat-cow position",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.flexibility",
+          "durationSeconds" : 30,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Cat-cow × 8 (breath-paced)",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.flexibility",
+          "durationSeconds" : 15,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Child's pose (3-4 breaths)",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ pushup position",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.strengthtraining.functional",
+          "durationSeconds" : 20,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Pushups × 10",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ standing",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.flexibility",
+          "durationSeconds" : 30,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Forward fold + heel pumps × 10",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.strengthtraining.functional",
+          "durationSeconds" : 30,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Bodyweight squats × 15",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ pushup position",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.strengthtraining.functional",
+          "durationSeconds" : 20,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Pushups × 10",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "(stay down)",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.run",
+          "durationSeconds" : 30,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Mountain climbers",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ pushup position",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.strengthtraining.functional",
+          "durationSeconds" : 20,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Pushups × 10",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Move to position.",
+            "Settle in."
+          ],
+          "customSymbol" : "arrow.right.circle",
+          "durationSeconds" : 5,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "→ back (dead bug) or stay (plank)",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.core.training",
+          "durationSeconds" : 30,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Dead bug × 8/side OR plank hold",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breathe through it.",
+            "Slow and steady.",
+            "Stay in the body.",
+            "Quality over speed.",
+            "Engage the core.",
+            "Drop the shoulders.",
+            "Don't grip — relax what you can."
+          ],
+          "customSymbol" : "figure.mind.and.body",
+          "durationSeconds" : 25,
+          "endSoundId" : "",
+          "kind" : "work",
+          "name" : "Stand, breath, reset",
+          "startSoundId" : "bell_tick"
+        },
+        {
+          "customSlogans" : [
+            "Breath in.",
+            "Breath out.",
+            "Notice.",
+            "Return."
+          ],
+          "customSymbol" : "figure.mind.and.body",
+          "durationSeconds" : 600,
+          "kind" : "openingCircle",
+          "name" : "Silent meditation"
+        },
+        {
+          "customSlogans" : [
+            "Clean? Close-call? Slipped?",
+            "If non-clean: when? where?",
+            "Prior 2 hours — state, trigger, device?",
+            "Log it in ~/AI/personal/partnership/.",
+            "If slip — text or call Adam within 24 hrs."
+          ],
+          "customSymbol" : "checkmark.bubble",
+          "durationSeconds" : 300,
+          "kind" : "closingCircle",
+          "name" : "Morning self check-in"
+        },
+        {
+          "customSlogans" : [
+            "Stand.",
+            "Hydrate.",
+            "Gather your things.",
+            "Move toward the gym.",
+            "Don't sit down."
+          ],
+          "customSymbol" : "figure.walk",
+          "durationSeconds" : 270,
+          "kind" : "shortBreak",
+          "name" : "Buffer — into gym block"
+        }
+      ],
+      "name" : "Morning Practice",
+      "remoteId" : "morning-practice",
+      "version" : 1
+    }
+  ]
+}
